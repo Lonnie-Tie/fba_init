@@ -1,0 +1,43 @@
+{
+  "menu": {
+    "list": "租户列表",
+    "package": "租户套餐"
+  },
+  "entity": {
+    "tenant": "租户",
+    "package": "租户套餐"
+  },
+  "field": {
+    "name": "租户名称",
+    "code": "租户编码",
+    "domain": "域名",
+    "package": "套餐",
+    "packageName": "套餐名称",
+    "contact": "联系人",
+    "phone": "手机号",
+    "expireTime": "过期时间",
+    "adminUsername": "管理员账号",
+    "adminPassword": "管理员密码",
+    "newPassword": "新密码",
+    "sort": "排序"
+  },
+  "action": {
+    "batchDelete": "批量删除",
+    "changeAdminPwd": "修改管理员密码",
+    "more": "更多"
+  },
+  "confirm": {
+    "batchDelete": "确定删除已勾选的租户吗？"
+  },
+  "validate": {
+    "passwordRequired": "请输入新密码",
+    "passwordMin": "密码长度不能少于 6 个字符",
+    "passwordMax": "密码长度不能超过 20 个字符"
+  },
+  "package": {
+    "menuTree": "套餐菜单",
+    "checkStrict": "父子独立",
+    "checkLinked": "父子联动",
+    "emptyMenuTree": "暂无菜单数据"
+  }
+}

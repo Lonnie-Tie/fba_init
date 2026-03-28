@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "fba": {
+      "source": "fastapi-practices/skills",
+      "sourceType": "github",
+      "computedHash": "cf9555c2ed935c84388e72725b9bf540c1bd588d44e301523161894674b6b05c"
+    }
+  }
+}

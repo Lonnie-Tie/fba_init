@@ -1,0 +1,42 @@
+{
+  "menu": {
+    "root": "版权项目",
+    "trainingList": "培训项目",
+    "trainingForm": "培训项目编辑"
+  },
+  "training": {
+    "customerProject": "客户项目",
+    "projectNo": "项目编号",
+    "creator": "创建人",
+    "createdAt": "创建时间",
+    "publishStatus": "发布状态",
+    "closeStatus": "结项状态",
+    "deadline": "截止日期",
+    "h5Qr": "学员H5",
+    "qrTitle": "学员二维码",
+    "qrHint": "微信 / 浏览器扫码进入H5详情",
+    "published": "已发布",
+    "unpublished": "未发布",
+    "closed": "已结项",
+    "notClosed": "未结项",
+    "publish": "上架",
+    "unpublish": "下架",
+    "close": "结项",
+    "basicInfo": "项目基础信息",
+    "phases": "项目环节阶段",
+    "prePhase": "项目前",
+    "midPhase": "项目中",
+    "postPhase": "项目后",
+    "students": "学员管理",
+    "questionnaires": "问卷",
+    "homework": "课后作业",
+    "fills": "学员填写记录",
+    "submissions": "作业提交记录",
+    "importCsv": "导入CSV",
+    "typeSurvey": "调研问卷",
+    "typeInterview": "访谈问卷",
+    "typeEval": "测评问卷",
+    "personaHint": "选择Agent工具，效果展示在下方区域（占位）",
+    "materialPlaceholder": "素材上传请使用系统文件上传接口（占位）"
+  }
+}

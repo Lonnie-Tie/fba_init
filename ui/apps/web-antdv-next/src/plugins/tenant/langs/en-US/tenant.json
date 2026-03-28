@@ -1,0 +1,43 @@
+{
+  "menu": {
+    "list": "Tenants",
+    "package": "Tenant packages"
+  },
+  "entity": {
+    "tenant": "Tenant",
+    "package": "Package"
+  },
+  "field": {
+    "name": "Tenant name",
+    "code": "Tenant code",
+    "domain": "Domain",
+    "package": "Package",
+    "packageName": "Package name",
+    "contact": "Contact",
+    "phone": "Phone",
+    "expireTime": "Expire time",
+    "adminUsername": "Admin username",
+    "adminPassword": "Admin password",
+    "newPassword": "New password",
+    "sort": "Sort"
+  },
+  "action": {
+    "batchDelete": "Batch delete",
+    "changeAdminPwd": "Change admin password",
+    "more": "More"
+  },
+  "confirm": {
+    "batchDelete": "Delete selected tenants?"
+  },
+  "validate": {
+    "passwordRequired": "Please enter a new password",
+    "passwordMin": "Password must be at least 6 characters",
+    "passwordMax": "Password must be at most 20 characters"
+  },
+  "package": {
+    "menuTree": "Package menus",
+    "checkStrict": "Independent",
+    "checkLinked": "Linked",
+    "emptyMenuTree": "No menu data"
+  }
+}

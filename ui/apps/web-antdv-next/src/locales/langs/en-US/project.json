@@ -1,0 +1,42 @@
+{
+  "menu": {
+    "root": "Copyright",
+    "trainingList": "Training projects",
+    "trainingForm": "Edit project"
+  },
+  "training": {
+    "customerProject": "Customer project",
+    "projectNo": "Project No.",
+    "creator": "Creator",
+    "createdAt": "Created",
+    "publishStatus": "Publish status",
+    "closeStatus": "Close status",
+    "deadline": "Deadline",
+    "h5Qr": "Student H5",
+    "qrTitle": "QR code",
+    "qrHint": "Scan to open H5",
+    "published": "Published",
+    "unpublished": "Draft",
+    "closed": "Closed",
+    "notClosed": "Open",
+    "publish": "Publish",
+    "unpublish": "Unpublish",
+    "close": "Close",
+    "basicInfo": "Basic info",
+    "phases": "Phases",
+    "prePhase": "Pre-project",
+    "midPhase": "In progress",
+    "postPhase": "Post-project",
+    "students": "Students",
+    "questionnaires": "Questionnaires",
+    "homework": "Homework",
+    "fills": "Fill records",
+    "submissions": "Submissions",
+    "importCsv": "Import CSV",
+    "typeSurvey": "Survey",
+    "typeInterview": "Interview",
+    "typeEval": "Evaluation",
+    "personaHint": "Agent placeholder",
+    "materialPlaceholder": "Upload via file API (placeholder)"
+  }
+}
